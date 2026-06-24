@@ -1,0 +1,20 @@
+models:
+  - id: "gpt-4o"
+    provider: "openrouter"
+    upstream_model: "openai/gpt-4o"
+    upstream_base_url: "https://openrouter.ai/api/v1"
+
+  - id: "claude-3.5-sonnet"
+    provider: "openrouter"
+    upstream_model: "anthropic/claude-3.5-sonnet"
+    upstream_base_url: "https://openrouter.ai/api/v1"
+
+  - id: "deepseek-v3"
+    provider: "deepinfra"
+    upstream_model: "deepseek-ai/DeepSeek-V3"
+    upstream_base_url: "https://api.deepinfra.com/v1/openai"
+
+  - id: "llama-3.1-70b"
+    provider: "together"
+    upstream_model: "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
+    upstream_base_url: "https://api.together.xyz/v1"
