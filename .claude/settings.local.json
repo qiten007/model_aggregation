@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx superpowers-zh *)",
+      "Bash(python -c \"import yaml; print\\('yaml ok'\\)\")",
+      "Bash(python -c \"import dotenv; print\\('dotenv ok'\\)\")",
+      "Bash(python -c \"import pytest; print\\('pytest ok'\\)\")",
+      "Bash(python -m pytest tests/test_config.py -v)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(python -c \"from app.config import find_model; print\\(find_model\\('gpt-4o'\\)\\); print\\(find_model\\('nonexistent'\\)\\)\")",
+      "Bash(python -m pytest --tb=short)",
+      "Bash(pip install *)",
+      "Bash(python -m pytest --version)",
+      "Bash(python -m pytest tests/test_models.py -v)"
+    ]
+  }
+}
